@@ -1,0 +1,6 @@
+{
+  "name": "Chess",
+  "description": "An elegant, modern chess application for Android featuring local multiplayer, an offline AI opponent with adjustable difficulties, and stunning customizable board themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
